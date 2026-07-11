@@ -631,11 +631,11 @@ footer {
     }
     .process-steps {
         flex-direction: column;
-        gap: 2rem;
+        gap: 2.5rem;
     }
     .step {
         max-width: 100%;
-        text-align: center;
+        text-align: left;
     }
     .step-arrow {
         display: none;
