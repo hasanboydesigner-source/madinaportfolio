@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Madina Abdullayeva | Portfolio</title>
+    <meta name="description" content="Portfolio of Madina Abdullayeva, a 15-year-old creative Web Developer and UI/UX Designer from Uzbekistan.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+    <div class="container">
+        
+        <!-- Header -->
+        <header>
+            <div class="header-top">
+                <p class="subtitle" data-i18n="subtitle">VEB DASTURCHI VA UI/UX DIZAYNER</p>
+                <div class="controls">
+                    <button id="theme-toggle" class="icon-btn" aria-label="Toggle Dark Mode">
+                        <i class="ph ph-moon"></i>
+                    </button>
+                    <div class="lang-switcher">
+                        <i class="ph ph-globe"></i>
+                        <select id="lang-select">
+                            <option value="uz">O'zbek</option>
+                            <option value="en">English</option>
+                            <option value="ru">Русский</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="title-wrapper">
+                <h1 class="main-title" data-i18n="portfolio">PORTFOLIO</h1>
+                <div class="badge">
+                    <svg viewBox="0 0 100 100" class="rotating-text">
+                        <path id="circle" d="M 50, 50 m -37, 0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0" fill="transparent" />
+                        <text>
+                            <textPath href="#circle" startOffset="0%" data-i18n="badgeText">
+                                PUXTA DIZAYN • MA'NOLI TA'SIR • 
+                            </textPath>
+                        </text>
+                    </svg>
+                    <div class="badge-center">MA</div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h2 class="hero-statement" data-i18n="heroStatement">
+                    Men <br><em>ilhomlantiruvchi</em> va <em>bog'lovchi</em> <br>raqamli tajribalarni yarataman.
+                </h2>
+                <p class="hero-bio" data-i18n="heroBio">
+                    Salom, men Madina Abdullayeva. Men 15 yoshdaman va Boborahim Mashrab maktabida o'qiyman. Zamonaviy, foydalanuvchiga qulay veb-saytlar va chiroyli poster dizaynlarini yaratishga qiziqaman. Figmada dizayn chizish yoki kod yozishdan bo'sh vaqtimda badiiy kitoblar o'qish, koreys seriallarini ko'rish va yoqimli qahramonlarning rasmini chizishni yaxshi ko'raman.
+                </p>
+            </div>
+            <div class="hero-image-wrapper">
+                <img src="assets/hero.png" alt="Creative Workspace" class="hero-img">
+                <div class="location">
+                    <i class="ph-fill ph-map-pin"></i>
+                    <p data-i18n="location">O'ZBEKISTON</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats-banner">
+            <div class="stat-item">
+                <i class="ph ph-desktop"></i>
+                <div class="stat-text">
+                    <strong data-i18n="statWeb">VEB</strong>
+                    <span data-i18n="statWebSub">SAYT YARATISH</span>
+                </div>
+            </div>
+            <div class="divider"></div>
+            <div class="stat-item">
+                <i class="ph ph-figma-logo"></i>
+                <div class="stat-text">
+                    <strong data-i18n="statFigma">FIGMA</strong>
+                    <span data-i18n="statFigmaSub">UI/UX DIZAYN</span>
+                </div>
+            </div>
+            <div class="divider"></div>
+            <div class="stat-item">
+                <i class="ph ph-paint-brush"></i>
+                <div class="stat-text">
+                    <strong data-i18n="statPosters">POSTERLAR</strong>
+                    <span data-i18n="statPostersSub">KREATIV DIZAYN</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services & Interests -->
+        <section class="services-interests">
+            <div class="interests">
+                <div class="section-header">
+                    <h3 data-i18n="hobbiesTitle">MENING HOBBIYLARIM</h3>
+                    <a href="#contact" class="link-arrow"><span data-i18n="letsConnect">BOG'LANISH</span> <i class="ph ph-arrow-right"></i></a>
+                </div>
+                
+                <div class="interest-cards">
+                    <div class="card">
+                        <i class="ph ph-book-open"></i>
+                        <h4 data-i18n="bookTitle">Badiiy Kitoblar</h4>
+                        <p data-i18n="bookDesc">Tasavvur olamiga sho'ng'ish va qiziqarli voqealarni o'rganish.</p>
+                    </div>
+                    <div class="card dark">
+                        <i class="ph ph-television"></i>
+                        <h4 data-i18n="kdramaTitle">Koreys Seriallari</h4>
+                        <p data-i18n="kdramaDesc">Hissiy voqealar, ajoyib musiqalar va go'zal manzaralardan zavqlanish.</p>
+                    </div>
+                    <div class="card">
+                        <i class="ph ph-pencil-line"></i>
+                        <h4 data-i18n="drawingTitle">Rasm Chizish</h4>
+                        <p data-i18n="drawingDesc">Qahramonlarni chizish, yoqimli g'oyalarni hayotga tatbiq etish va san'at.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="services">
+                <h3 class="section-header" data-i18n="skillsTitle">MENING QOBILIYATLARIM</h3>
+                <ul class="service-list">
+                    <li>
+                        <div class="icon-box"><i class="ph ph-browser"></i></div>
+                        <div>
+                            <h4 data-i18n="skillWeb">VEB DASTURLASH</h4>
+                            <p data-i18n="skillWebDesc">Har qanday qurilmada chiroyli ko'rinuvchi moslashuvchan veb-saytlar.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="icon-box"><i class="ph ph-layout"></i></div>
+                        <div>
+                            <h4 data-i18n="skillUi">UI/UX DIZAYN</h4>
+                            <p data-i18n="skillUiDesc">Figma dasturida intuitiv interfeyslar va go'zal foydalanuvchi tajribasi.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="icon-box"><i class="ph ph-image"></i></div>
+                        <div>
+                            <h4 data-i18n="skillPoster">POSTER DIZAYNI</h4>
+                            <p data-i18n="skillPosterDesc">E'tiborni tortuvchi posterlar va vizual materiallar.</p>
+                        </div>
+                    </li>
+                </ul>
+                <a href="#contact" class="text-link"><span data-i18n="andMore">VA BOSHQA</span> <i class="ph ph-arrow-right"></i></a>
+            </div>
+        </section>
+
+        <!-- Process Section -->
+        <section class="process">
+            <h3 data-i18n="processTitle">MENING DIZAYN JARAYONIM</h3>
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-num">01</div>
+                    <h4 data-i18n="step1Title">KASHF ETISH</h4>
+                    <p data-i18n="step1Desc">Loyiha uchun maqsadlar, auditoriya va ko'rinishni tushunish.</p>
+                </div>
+                <div class="step-arrow"><i class="ph ph-arrow-right"></i></div>
+                <div class="step">
+                    <div class="step-num">02</div>
+                    <h4 data-i18n="step2Title">REJA</h4>
+                    <p data-i18n="step2Desc">Izlanish, strategiya va tuzilma asoslari.</p>
+                </div>
+                <div class="step-arrow"><i class="ph ph-arrow-right"></i></div>
+                <div class="step">
+                    <div class="step-num">03</div>
+                    <h4 data-i18n="step3Title">DIZAYN</h4>
+                    <p data-i18n="step3Desc">Figma dasturida toza, zamonaviy va maqsadli vizual dizaynlarni yaratish.</p>
+                </div>
+                <div class="step-arrow"><i class="ph ph-arrow-right"></i></div>
+                <div class="step">
+                    <div class="step-num">04</div>
+                    <h4 data-i18n="step4Title">DASTURLASH</h4>
+                    <p data-i18n="step4Desc">Veb uchun tez, moslashuvchan va kengaytiriluvchi kod yozish.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA & Footer -->
+        <section class="cta" id="contact">
+            <div class="cta-box">
+                <div class="cta-text">
+                    <i class="ph ph-envelope-simple"></i>
+                    <h2 data-i18n="ctaTitle">Keling, birgalikda <br><em>go'zal</em> narsa yaratamiz.</h2>
+                </div>
+                <div class="cta-action">
+                    <p data-i18n="ctaDesc">Men doimo yangi loyihalar, o'rganish imkoniyatlari va hamkorlikka ochiqman.</p>
+                    <a href="#" class="btn"><span data-i18n="getInTouch">ALOQAGA CHIQISH</span> <i class="ph ph-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div class="footer-brand">
+                <div class="footer-logo">MA</div>
+                <div class="footer-name">
+                    <strong>MADINA ABDULLAYEVA</strong>
+                    <span data-i18n="footerRole">VEB DASTURCHI VA IJODKOR</span>
+                </div>
+            </div>
+            <div class="footer-contact">
+                <p><i class="ph ph-envelope"></i> hello@madina.uz</p>
+                <p><i class="ph ph-map-pin"></i> <span data-i18n="location">O'ZBEKISTON</span></p>
+            </div>
+            <div class="footer-social">
+                <span data-i18n="footerConnect">BOG'LANISH</span>
+                <div class="social-icons">
+                    <a href="#"><i class="ph ph-instagram-logo"></i></a>
+                    <a href="#"><i class="ph ph-telegram-logo"></i></a>
+                    <a href="#"><i class="ph ph-github-logo"></i></a>
+                </div>
+            </div>
+        </footer>
+    </div>
+    
+    <!-- Scripts -->
+    <script src="translations.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
